@@ -1,6 +1,8 @@
 # BlockStopShop console app
 
-Build the database in SSMS using the team's [FinalProject.sql](https://github.com/jollyrancher1134/BlockStopShop/blob/main/FinalProject.sql) on your local class/test SQL Server. The script rebuilds the BlockStopShop database and replaces its data. The app uses the connection string required by the outline, with Windows authentication on the default localhost instance.
+Build the database in SSMS using the team's [FinalProject.sql](https://github.com/jollyrancher1134/BlockStopShop/blob/main/FinalProject.sql) on your local class/test SQL Server. The script rebuilds the BlockStopShop database and replaces its data. The app uses the connection string required by the project instructions, with Windows authentication on the default localhost instance.
+
+We added TrustServerCertificate=True to the connection string so the app connects to a fresh SQL Server install.
 
 From this project folder, run `dotnet run` with the .NET 8 SDK. NuGet restores Microsoft.Data.SqlClient. Type `/help` to see the commands.
 
